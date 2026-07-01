@@ -1,0 +1,241 @@
+Order_ID,Order_Date,Product_Code,Product_Category,Customer,Quantity_KG,Unit_Price_INR,Order_Value_INR,Vendor_Name,Transport_Mode,Warehouse,Planned_Lead_Days,Planned_Delivery_Date,Actual_Delivery_Date,Delay_Days,Delivery_Status,Delay_Cause,Delay_Cost_INR,Inspection_Passed,Vendor_Score
+MNT-2024-1001,8/14/2024,Abrasion-AR,Hard Facing,BHEL Trichy,1304,216.4,282185.6,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,20,9/3/2024,9/9/2024,6,Delayed,Transport Delay,3924,Yes,2.1
+MNT-2024-1002,9/24/2024,ENiFe-CI,Cast Iron,BHEL Ranipet,1939,160.53,311267.67,VendorD - Coating Chemicals,Rail,BHEL Gate Store,18,10/12/2024,10/18/2024,6,Delayed,High Demand Surge,2574,Yes,1.8
+MNT-2024-1003,5/3/2024,E6010,Mild Steel,BHEL Trichy,199,113.71,22628.29,VendorC - Wire Rod Co,Road,BHEL Gate Store,23,5/26/2024,6/4/2024,9,Delayed,Equipment Breakdown,7425,Yes,3.6
+MNT-2024-1004,3/11/2024,E7014,Mild Steel,Babcock Borsig,499,185.8,92714.2,VendorC - Wire Rod Co,Rail,Thuvakudi WH-2,24,4/4/2024,4/17/2024,13,Delayed,Quality Rejection by BHEL,15691,No,3.5
+MNT-2024-1005,8/8/2024,E7014,Mild Steel,Babcock Borsig,877,130.78,114694.06,VendorB - Flux Materials,Rail,BHEL Gate Store,26,9/3/2024,9/3/2024,0,On-Time,None,0,Yes,3.4
+MNT-2024-1006,10/10/2024,E308-16,Stainless Steel,BHEL Trichy,952,179.93,171293.36,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,24,11/3/2024,11/25/2024,22,Delayed,Quality Rejection by BHEL,25058,No,2.7
+MNT-2024-1007,2/23/2024,E7018,Low Hydrogen,BHEL Ranipet,593,121.71,72174.03,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,12,3/6/2024,3/23/2024,17,Delayed,Equipment Breakdown,15045,Yes,2.1
+MNT-2024-1008,10/1/2024,E7014,Mild Steel,Mitsui Babcock,1218,151.77,184855.86,VendorC - Wire Rod Co,Road,Thuvakudi WH-1,26,10/27/2024,11/4/2024,8,Delayed,Transport Delay,2760,Yes,2.1
+MNT-2024-1009,1/9/2024,Abrasion-AR,Hard Facing,BHEL Ranipet,231,193.22,44633.82,VendorD - Coating Chemicals,Road,Thuvakudi WH-2,30,2/8/2024,2/8/2024,0,On-Time,None,0,Yes,3.2
+MNT-2024-1010,1/6/2024,Impact-AR,Hard Facing,BHEL Trichy,1182,141.4,167134.8,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,20,1/26/2024,1/26/2024,0,On-Time,None,0,Yes,4.8
+MNT-2024-1011,5/14/2024,ENi-CI,Cast Iron,BHEL Trichy,420,112.24,47140.8,VendorB - Flux Materials,Road,Thuvakudi WH-1,11,5/25/2024,5/25/2024,0,On-Time,None,0,Yes,3.6
+MNT-2024-1012,9/13/2024,E7018,Low Hydrogen,BHEL Ranipet,604,131.85,79637.4,VendorB - Flux Materials,Road,Thuvakudi WH-2,15,9/28/2024,9/28/2024,0,On-Time,None,0,Yes,3
+MNT-2024-1013,8/31/2024,E7018,Low Hydrogen,BHEL Trichy,1964,145.35,285467.4,VendorA - Iron Ore Supplies,Rail,BHEL Gate Store,17,9/17/2024,10/10/2024,23,Delayed,Quality Rejection by BHEL,33856,No,2.6
+MNT-2024-1014,6/24/2024,Impact-AR,Hard Facing,Mitsui Babcock,1754,204.06,357921.24,VendorC - Wire Rod Co,Rail,Thuvakudi WH-1,16,7/10/2024,7/24/2024,14,Delayed,Quality Rejection by BHEL,16996,No,3.8
+MNT-2024-1015,5/10/2024,E6013,Mild Steel,Mitsui Babcock,384,92.48,35512.32,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,23,6/2/2024,6/2/2024,0,On-Time,None,0,Yes,4.3
+MNT-2024-1016,5/30/2024,E316L,Stainless Steel,Mitsui Babcock,990,110.02,108919.8,VendorC - Wire Rod Co,Rail,BHEL Gate Store,11,6/10/2024,6/28/2024,18,Delayed,Quality Rejection by BHEL,22608,No,1.5
+MNT-2024-1017,6/7/2024,E308-16,Stainless Steel,Babcock Borsig,780,109.7,85566,VendorC - Wire Rod Co,Rail,Thuvakudi WH-1,16,6/23/2024,7/5/2024,12,Delayed,Raw Material Shortage,11880,Yes,1.7
+MNT-2024-1018,1/3/2024,E7018,Low Hydrogen,BHEL Ranipet,591,195.3,115422.3,VendorB - Flux Materials,Rail,BHEL Gate Store,12,1/15/2024,1/20/2024,5,Delayed,Transport Delay,2520,Yes,2.8
+MNT-2024-1019,10/26/2024,E316L,Stainless Steel,BHEL Trichy,1797,186.32,334817.04,VendorC - Wire Rod Co,Rail,Thuvakudi WH-1,26,11/21/2024,12/3/2024,12,Delayed,High Demand Surge,4788,Yes,3.3
+MNT-2024-1020,11/12/2024,E9015-B9,Creep Resistant,Babcock Borsig,346,90.91,31454.86,VendorB - Flux Materials,Road,BHEL Gate Store,30,12/12/2024,12/21/2024,9,Delayed,Transport Delay,6075,Yes,3.1
+MNT-2024-1021,1/16/2024,ENiFe-CI,Cast Iron,BHEL Trichy,322,171.01,55065.22,VendorA - Iron Ore Supplies,Rail,Thuvakudi WH-1,11,1/27/2024,2/9/2024,13,Delayed,Quality Rejection by BHEL,15405,No,3.4
+MNT-2024-1022,5/15/2024,ENiFe-CI,Cast Iron,BHEL Trichy,985,192.69,189799.65,VendorA - Iron Ore Supplies,Rail,Thuvakudi WH-2,10,5/25/2024,6/5/2024,11,Delayed,High Demand Surge,5214,Yes,1.7
+MNT-2024-1023,5/15/2024,ENiFe-CI,Cast Iron,BHEL Trichy,1543,187.12,288726.16,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,17,6/1/2024,6/4/2024,3,Delayed,Improper Storage,1446,Yes,3.7
+MNT-2024-1024,5/27/2024,E309,Stainless Steel,Mitsui Babcock,1313,170.43,223774.59,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,11,6/7/2024,6/13/2024,6,Delayed,High Demand Surge,1434,Yes,2.9
+MNT-2024-1025,9/3/2024,E308-16,Stainless Steel,BHEL Trichy,1044,121.28,126616.32,VendorC - Wire Rod Co,Rail,Thuvakudi WH-1,11,9/14/2024,9/29/2024,15,Delayed,Payment Delay,6750,Yes,3.1
+MNT-2024-1026,8/26/2024,E8018-B2,Creep Resistant,BHEL Ranipet,1880,159.13,299164.4,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,13,9/8/2024,9/17/2024,9,Delayed,Equipment Breakdown,7083,Yes,3.7
+MNT-2024-1027,7/17/2024,E6013,Mild Steel,BHEL Trichy,1927,212.65,409776.55,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,16,8/2/2024,8/18/2024,16,Delayed,Quality Rejection by BHEL,14016,No,2.8
+MNT-2024-1028,11/4/2024,E7014,Mild Steel,BHEL Ranipet,1091,122.74,133909.34,VendorC - Wire Rod Co,Road,Thuvakudi WH-1,30,12/4/2024,12/17/2024,13,Delayed,Quality Rejection by BHEL,15249,No,2
+MNT-2024-1029,12/14/2024,E309,Stainless Steel,BHEL Trichy,880,125.76,110668.8,VendorB - Flux Materials,Road,Thuvakudi WH-2,24,1/7/2025,1/7/2025,0,On-Time,None,0,Yes,3.3
+MNT-2024-1030,6/15/2024,E308-16,Stainless Steel,BHEL Trichy,1768,138.77,245345.36,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,20,7/5/2024,7/11/2024,6,Delayed,High Demand Surge,3390,Yes,1.5
+MNT-2024-1031,7/18/2024,E9015-B9,Creep Resistant,BHEL Trichy,206,133.7,27542.2,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,28,8/15/2024,8/26/2024,11,Delayed,Equipment Breakdown,10791,Yes,3.5
+MNT-2024-1032,5/16/2024,E7018,Low Hydrogen,BHEL Trichy,1096,127.61,139860.56,VendorC - Wire Rod Co,Rail,Thuvakudi WH-1,23,6/8/2024,6/25/2024,17,Delayed,Equipment Breakdown,18394,Yes,3.3
+MNT-2024-1033,2/11/2024,E316L,Stainless Steel,Mitsui Babcock,1961,183.87,360569.07,VendorD - Coating Chemicals,Rail,BHEL Gate Store,11,2/22/2024,3/17/2024,24,Delayed,Quality Rejection by BHEL,34296,No,3.2
+MNT-2024-1034,3/6/2024,E8018-B2,Creep Resistant,Mitsui Babcock,1017,141.01,143407.17,VendorD - Coating Chemicals,Road,BHEL Gate Store,15,3/21/2024,3/30/2024,9,Delayed,Payment Delay,4968,Yes,2.1
+MNT-2024-1035,5/2/2024,E9015-B9,Creep Resistant,Babcock Borsig,1039,160.24,166489.36,VendorC - Wire Rod Co,Road,BHEL Gate Store,19,5/21/2024,5/21/2024,0,On-Time,None,0,Yes,3.8
+MNT-2024-1036,9/11/2024,E7014,Mild Steel,BHEL Ranipet,500,146.15,73075,VendorA - Iron Ore Supplies,Rail,BHEL Gate Store,27,10/8/2024,10/18/2024,10,Delayed,Equipment Breakdown,11600,Yes,2.5
+MNT-2024-1037,10/11/2024,ENiFe-CI,Cast Iron,BHEL Trichy,703,117.28,82447.84,VendorA - Iron Ore Supplies,Rail,Thuvakudi WH-2,12,10/23/2024,10/30/2024,7,Delayed,High Demand Surge,3437,Yes,2
+MNT-2024-1038,9/25/2024,E6013,Mild Steel,BHEL Ranipet,821,121.48,99735.08,VendorD - Coating Chemicals,Road,Thuvakudi WH-2,16,10/11/2024,10/30/2024,19,Delayed,Raw Material Shortage,12597,Yes,2.6
+MNT-2024-1039,5/18/2024,ENi-CI,Cast Iron,Babcock Borsig,837,138.97,116317.89,VendorB - Flux Materials,Rail,Thuvakudi WH-1,17,6/4/2024,6/18/2024,14,Delayed,Raw Material Shortage,14588,Yes,3.7
+MNT-2024-1040,8/5/2024,Impact-AR,Hard Facing,Mitsui Babcock,1252,151.13,189214.76,VendorA - Iron Ore Supplies,Rail,Thuvakudi WH-1,25,8/30/2024,8/30/2024,0,On-Time,None,0,Yes,3.1
+MNT-2024-1041,2/25/2024,Impact-AR,Hard Facing,BHEL Ranipet,366,105.53,38623.98,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,17,3/13/2024,3/17/2024,4,Delayed,Transport Delay,2676,Yes,3.1
+MNT-2024-1042,1/21/2024,Impact-AR,Hard Facing,Mitsui Babcock,1652,101.96,168437.92,VendorD - Coating Chemicals,Road,BHEL Gate Store,10,1/31/2024,2/16/2024,16,Delayed,Raw Material Shortage,10208,Yes,3
+MNT-2024-1043,2/27/2024,E7018,Low Hydrogen,Babcock Borsig,194,125.55,24356.7,VendorC - Wire Rod Co,Road,BHEL Gate Store,13,3/11/2024,3/25/2024,14,Delayed,Equipment Breakdown,12544,Yes,2.4
+MNT-2024-1044,6/3/2024,E7016,Low Hydrogen,Mitsui Babcock,620,214.46,132965.2,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,24,6/27/2024,7/4/2024,7,Delayed,Seasonal Disruption,1568,Yes,2.6
+MNT-2024-1045,11/28/2024,E7016,Low Hydrogen,BHEL Ranipet,163,87.94,14334.22,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,19,12/17/2024,12/31/2024,14,Delayed,Raw Material Shortage,14420,Yes,1.7
+MNT-2024-1046,1/18/2024,E7016,Low Hydrogen,BHEL Ranipet,1521,141.78,215647.38,VendorC - Wire Rod Co,Rail,Thuvakudi WH-2,20,2/7/2024,2/22/2024,15,Delayed,Payment Delay,9030,Yes,2
+MNT-2024-1047,4/12/2024,Abrasion-AR,Hard Facing,BHEL Trichy,1618,195.7,316642.6,VendorA - Iron Ore Supplies,Rail,Thuvakudi WH-2,19,5/1/2024,5/1/2024,0,On-Time,None,0,Yes,3.5
+MNT-2024-1048,9/10/2024,E7016,Low Hydrogen,BHEL Trichy,433,206.02,89206.66,VendorC - Wire Rod Co,Road,BHEL Gate Store,29,10/9/2024,10/9/2024,0,On-Time,None,0,Yes,4
+MNT-2024-1049,4/19/2024,E8018-B2,Creep Resistant,BHEL Trichy,1270,104.16,132283.2,VendorB - Flux Materials,Road,Thuvakudi WH-1,10,4/29/2024,4/29/2024,0,On-Time,None,0,Yes,3.1
+MNT-2024-1050,2/27/2024,E6013,Mild Steel,BHEL Trichy,1957,107.36,210103.52,VendorD - Coating Chemicals,Road,BHEL Gate Store,12,3/10/2024,3/26/2024,16,Delayed,Quality Rejection by BHEL,15824,No,3
+MNT-2024-1051,7/12/2024,ENiFe-CI,Cast Iron,BHEL Ranipet,729,144.73,105508.17,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,21,8/2/2024,8/6/2024,4,Delayed,Transport Delay,1204,Yes,1.7
+MNT-2024-1052,7/1/2024,E6010,Mild Steel,BHEL Trichy,1733,193.53,335387.49,VendorA - Iron Ore Supplies,Rail,Thuvakudi WH-2,19,7/20/2024,8/1/2024,12,Delayed,Quality Rejection by BHEL,10200,No,3.1
+MNT-2024-1053,7/5/2024,E7016,Low Hydrogen,BHEL Trichy,112,170.27,19070.24,VendorD - Coating Chemicals,Rail,Thuvakudi WH-2,25,7/30/2024,8/9/2024,10,Delayed,Raw Material Shortage,10140,Yes,1.6
+MNT-2024-1054,2/2/2024,E6013,Mild Steel,BHEL Ranipet,744,134,99696,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,29,3/2/2024,3/10/2024,8,Delayed,Transport Delay,4920,Yes,1.6
+MNT-2024-1055,1/2/2024,E9015-B9,Creep Resistant,BHEL Ranipet,1926,193.76,373181.76,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,29,1/31/2024,1/31/2024,0,On-Time,None,0,Yes,4.9
+MNT-2024-1056,8/26/2024,E6010,Mild Steel,BHEL Trichy,1667,118.89,198189.63,VendorB - Flux Materials,Road,Thuvakudi WH-2,22,9/17/2024,9/30/2024,13,Delayed,Raw Material Shortage,14365,Yes,1.8
+MNT-2024-1057,4/30/2024,E309,Stainless Steel,BHEL Trichy,1813,128.14,232317.82,VendorC - Wire Rod Co,Rail,BHEL Gate Store,20,5/20/2024,5/30/2024,10,Delayed,Equipment Breakdown,13100,Yes,1.7
+MNT-2024-1058,2/3/2024,E7016,Low Hydrogen,BHEL Trichy,119,150.03,17853.57,VendorB - Flux Materials,Rail,Thuvakudi WH-2,30,3/4/2024,3/17/2024,13,Delayed,Equipment Breakdown,13429,Yes,1.9
+MNT-2024-1059,2/13/2024,E316L,Stainless Steel,Mitsui Babcock,247,141.84,35034.48,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,16,2/29/2024,3/16/2024,16,Delayed,Equipment Breakdown,18512,Yes,1.9
+MNT-2024-1060,5/30/2024,E7014,Mild Steel,BHEL Trichy,1210,121.13,146567.3,VendorB - Flux Materials,Road,Thuvakudi WH-2,18,6/17/2024,6/26/2024,9,Delayed,Equipment Breakdown,8694,Yes,2
+MNT-2024-1061,10/23/2024,E7016,Low Hydrogen,BHEL Trichy,718,93.75,67312.5,VendorB - Flux Materials,Rail,Thuvakudi WH-2,16,11/8/2024,11/17/2024,9,Delayed,Payment Delay,4725,Yes,2.7
+MNT-2024-1062,2/22/2024,E7016,Low Hydrogen,BHEL Ranipet,1022,204.18,208671.96,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,10,3/3/2024,3/11/2024,8,Delayed,Equipment Breakdown,9272,Yes,3.6
+MNT-2024-1063,4/7/2024,E6013,Mild Steel,Mitsui Babcock,1745,163.73,285708.85,VendorB - Flux Materials,Road,Thuvakudi WH-1,29,5/6/2024,5/6/2024,0,On-Time,None,0,Yes,4.9
+MNT-2024-1064,5/13/2024,E308-16,Stainless Steel,BHEL Ranipet,266,171.06,45501.96,VendorB - Flux Materials,Road,BHEL Gate Store,10,5/23/2024,5/23/2024,0,On-Time,None,0,Yes,4.4
+MNT-2024-1065,1/23/2024,E308-16,Stainless Steel,BHEL Trichy,572,90.16,51571.52,VendorC - Wire Rod Co,Road,Thuvakudi WH-1,16,2/8/2024,2/15/2024,7,Delayed,Improper Storage,3381,Yes,3.6
+MNT-2024-1066,7/9/2024,Impact-AR,Hard Facing,BHEL Trichy,1321,127.15,167965.15,VendorC - Wire Rod Co,Road,BHEL Gate Store,15,7/24/2024,8/1/2024,8,Delayed,Payment Delay,3328,Yes,3.3
+MNT-2024-1067,12/5/2024,ENiFe-CI,Cast Iron,BHEL Ranipet,366,171.29,62692.14,VendorD - Coating Chemicals,Road,Thuvakudi WH-2,27,1/1/2025,1/7/2025,6,Delayed,Equipment Breakdown,8208,Yes,1.9
+MNT-2024-1068,1/27/2024,E9015-B9,Creep Resistant,BHEL Trichy,1576,161.48,254492.48,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,19,2/15/2024,2/23/2024,8,Delayed,Transport Delay,4096,Yes,2.5
+MNT-2024-1069,7/26/2024,Impact-AR,Hard Facing,Mitsui Babcock,1979,85.79,169778.41,VendorC - Wire Rod Co,Rail,Thuvakudi WH-2,16,8/11/2024,8/16/2024,5,Delayed,High Demand Surge,2080,Yes,1.8
+MNT-2024-1070,3/7/2024,E6010,Mild Steel,BHEL Trichy,155,159.46,24716.3,VendorC - Wire Rod Co,Road,Thuvakudi WH-1,10,3/17/2024,4/3/2024,17,Delayed,Raw Material Shortage,17102,Yes,1.7
+MNT-2024-1071,5/25/2024,ENi-CI,Cast Iron,Babcock Borsig,1117,108.19,120848.23,VendorB - Flux Materials,Rail,Thuvakudi WH-2,15,6/9/2024,6/11/2024,2,Delayed,Improper Storage,410,Yes,2.4
+MNT-2024-1072,1/23/2024,Abrasion-AR,Hard Facing,Mitsui Babcock,694,92.21,63993.74,VendorB - Flux Materials,Road,Thuvakudi WH-1,25,2/17/2024,3/3/2024,15,Delayed,Equipment Breakdown,16455,Yes,1.7
+MNT-2024-1073,7/26/2024,E9015-B9,Creep Resistant,BHEL Ranipet,1783,111.48,198768.84,VendorB - Flux Materials,Rail,BHEL Gate Store,29,8/24/2024,8/24/2024,0,On-Time,None,0,Yes,3.9
+MNT-2024-1074,7/2/2024,ENi-CI,Cast Iron,BHEL Trichy,356,118.35,42132.6,VendorD - Coating Chemicals,Rail,Thuvakudi WH-2,13,7/15/2024,7/23/2024,8,Delayed,Payment Delay,3368,Yes,3.5
+MNT-2024-1075,7/18/2024,Impact-AR,Hard Facing,Mitsui Babcock,983,159.26,156552.58,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,29,8/16/2024,8/23/2024,7,Delayed,High Demand Surge,3724,Yes,2.5
+MNT-2024-1076,9/14/2024,ENi-CI,Cast Iron,BHEL Trichy,416,88.16,36674.56,VendorD - Coating Chemicals,Road,Thuvakudi WH-2,24,10/8/2024,11/2/2024,25,Delayed,Quality Rejection by BHEL,31900,No,2
+MNT-2024-1077,7/23/2024,Abrasion-AR,Hard Facing,BHEL Ranipet,187,102.34,19137.58,VendorD - Coating Chemicals,Rail,Thuvakudi WH-2,13,8/5/2024,8/28/2024,23,Delayed,Quality Rejection by BHEL,27002,No,1.7
+MNT-2024-1078,3/7/2024,E309,Stainless Steel,BHEL Ranipet,1938,184.02,356630.76,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,12,3/19/2024,3/19/2024,0,On-Time,None,0,Yes,4.6
+MNT-2024-1079,2/3/2024,ENiFe-CI,Cast Iron,BHEL Trichy,1549,178.49,276481.01,VendorD - Coating Chemicals,Rail,Thuvakudi WH-1,29,3/3/2024,3/16/2024,13,Delayed,Quality Rejection by BHEL,12974,No,1.8
+MNT-2024-1080,6/28/2024,E309,Stainless Steel,BHEL Trichy,1598,119.05,190241.9,VendorB - Flux Materials,Rail,Thuvakudi WH-1,29,7/27/2024,8/8/2024,12,Delayed,Raw Material Shortage,10572,Yes,3.6
+MNT-2024-1081,5/14/2024,E309,Stainless Steel,BHEL Trichy,1086,117.05,127116.3,VendorD - Coating Chemicals,Rail,BHEL Gate Store,29,6/12/2024,6/12/2024,0,On-Time,None,0,Yes,3.7
+MNT-2024-1082,6/16/2024,E7016,Low Hydrogen,BHEL Trichy,395,191.94,75816.3,VendorB - Flux Materials,Road,BHEL Gate Store,22,7/8/2024,7/8/2024,0,On-Time,None,0,Yes,3.5
+MNT-2024-1083,9/23/2024,Abrasion-AR,Hard Facing,BHEL Ranipet,1460,204.14,298044.4,VendorC - Wire Rod Co,Road,BHEL Gate Store,28,10/21/2024,10/25/2024,4,Delayed,Transport Delay,1716,Yes,3.8
+MNT-2024-1084,7/7/2024,E8018-B2,Creep Resistant,Mitsui Babcock,349,133.63,46636.87,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,28,8/4/2024,8/23/2024,19,Delayed,Raw Material Shortage,12977,Yes,2.5
+MNT-2024-1085,5/9/2024,E7014,Mild Steel,BHEL Ranipet,1359,215.4,292728.6,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,19,5/28/2024,6/17/2024,20,Delayed,Raw Material Shortage,23980,Yes,3.6
+MNT-2024-1086,5/28/2024,E308-16,Stainless Steel,BHEL Ranipet,1331,143.35,190798.85,VendorA - Iron Ore Supplies,Rail,Thuvakudi WH-1,29,6/26/2024,7/11/2024,15,Delayed,Raw Material Shortage,14580,Yes,3.6
+MNT-2024-1087,1/2/2024,E7014,Mild Steel,BHEL Ranipet,776,126,97776,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,28,1/30/2024,2/5/2024,6,Delayed,Seasonal Disruption,1692,Yes,2.7
+MNT-2024-1088,11/15/2024,E316L,Stainless Steel,BHEL Ranipet,374,103.19,38593.06,VendorB - Flux Materials,Rail,Thuvakudi WH-2,25,12/10/2024,12/18/2024,8,Delayed,Payment Delay,6096,Yes,1.8
+MNT-2024-1089,5/15/2024,E6010,Mild Steel,BHEL Trichy,164,172.07,28219.48,VendorB - Flux Materials,Road,Thuvakudi WH-2,10,5/25/2024,6/2/2024,8,Delayed,Transport Delay,4832,Yes,3
+MNT-2024-1090,1/1/2024,E309,Stainless Steel,BHEL Ranipet,176,156.76,27589.76,VendorD - Coating Chemicals,Rail,Thuvakudi WH-1,11,1/12/2024,2/3/2024,22,Delayed,Quality Rejection by BHEL,21780,No,2
+MNT-2024-1091,10/9/2024,E6013,Mild Steel,Babcock Borsig,341,140.78,48005.98,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,16,10/25/2024,11/7/2024,13,Delayed,Equipment Breakdown,17186,Yes,3
+MNT-2024-1092,6/2/2024,E8018-B2,Creep Resistant,BHEL Ranipet,149,219.2,32660.8,VendorB - Flux Materials,Road,Thuvakudi WH-1,30,7/2/2024,7/18/2024,16,Delayed,Equipment Breakdown,19024,Yes,3.1
+MNT-2024-1093,12/1/2024,E6013,Mild Steel,BHEL Trichy,409,115.5,47239.5,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,24,12/25/2024,12/27/2024,2,Delayed,Improper Storage,566,Yes,2
+MNT-2024-1094,11/21/2024,E6013,Mild Steel,BHEL Trichy,1441,143.87,207316.67,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,27,12/18/2024,12/26/2024,8,Delayed,Improper Storage,3336,Yes,3.7
+MNT-2024-1095,1/8/2024,E7018,Low Hydrogen,BHEL Ranipet,583,207.13,120756.79,VendorB - Flux Materials,Road,BHEL Gate Store,15,1/23/2024,1/23/2024,0,On-Time,None,0,Yes,4.7
+MNT-2024-1096,6/17/2024,E7016,Low Hydrogen,Babcock Borsig,539,136.23,73427.97,VendorC - Wire Rod Co,Rail,Thuvakudi WH-2,29,7/16/2024,8/5/2024,20,Delayed,Raw Material Shortage,22980,Yes,2.6
+MNT-2024-1097,4/29/2024,Impact-AR,Hard Facing,BHEL Ranipet,1861,126.55,235509.55,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,28,5/27/2024,6/6/2024,10,Delayed,Raw Material Shortage,10000,Yes,2.9
+MNT-2024-1098,1/14/2024,E6010,Mild Steel,BHEL Ranipet,268,168.97,45283.96,VendorB - Flux Materials,Rail,Thuvakudi WH-1,13,1/27/2024,2/11/2024,15,Delayed,Quality Rejection by BHEL,17295,No,3.7
+MNT-2024-1099,11/25/2024,E9015-B9,Creep Resistant,BHEL Trichy,137,179.1,24536.7,VendorA - Iron Ore Supplies,Rail,BHEL Gate Store,30,12/25/2024,12/28/2024,3,Delayed,Transport Delay,999,Yes,3.5
+MNT-2024-1100,5/6/2024,Abrasion-AR,Hard Facing,BHEL Trichy,466,100.12,46655.92,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,16,5/22/2024,5/29/2024,7,Delayed,Raw Material Shortage,4823,Yes,3.4
+MNT-2024-1101,2/20/2024,E8018-B2,Creep Resistant,BHEL Ranipet,469,124.75,58507.75,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,30,3/21/2024,3/21/2024,0,On-Time,None,0,Yes,3.7
+MNT-2024-1102,7/7/2024,E7018,Low Hydrogen,BHEL Trichy,1625,215.14,349602.5,VendorC - Wire Rod Co,Road,Thuvakudi WH-1,20,7/27/2024,8/6/2024,10,Delayed,Transport Delay,4470,Yes,2.9
+MNT-2024-1103,2/20/2024,E6013,Mild Steel,Mitsui Babcock,1010,180.13,181931.3,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,21,3/12/2024,3/18/2024,6,Delayed,Transport Delay,3990,Yes,3.5
+MNT-2024-1104,1/1/2024,E6010,Mild Steel,BHEL Ranipet,463,123.93,57379.59,VendorC - Wire Rod Co,Rail,Thuvakudi WH-2,26,1/27/2024,2/13/2024,17,Delayed,Equipment Breakdown,12835,Yes,1.5
+MNT-2024-1105,6/26/2024,E309,Stainless Steel,BHEL Trichy,583,163.03,95046.49,VendorB - Flux Materials,Road,BHEL Gate Store,26,7/22/2024,7/22/2024,0,On-Time,None,0,Yes,3.3
+MNT-2024-1106,2/26/2024,Impact-AR,Hard Facing,BHEL Trichy,1620,95.92,155390.4,VendorB - Flux Materials,Road,Thuvakudi WH-1,30,3/27/2024,4/3/2024,7,Delayed,Seasonal Disruption,2709,Yes,3.3
+MNT-2024-1107,2/14/2024,E8018-B2,Creep Resistant,BHEL Trichy,1869,172.19,321823.11,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,23,3/8/2024,3/29/2024,21,Delayed,Quality Rejection by BHEL,21231,No,2.2
+MNT-2024-1108,4/29/2024,E316L,Stainless Steel,Babcock Borsig,309,156.76,48438.84,VendorB - Flux Materials,Road,BHEL Gate Store,24,5/23/2024,5/23/2024,0,On-Time,None,0,Yes,4.5
+MNT-2024-1109,6/16/2024,Abrasion-AR,Hard Facing,BHEL Ranipet,368,202.18,74402.24,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,26,7/12/2024,7/12/2024,0,On-Time,None,0,Yes,3.9
+MNT-2024-1110,12/18/2024,ENiFe-CI,Cast Iron,BHEL Ranipet,1236,116.19,143610.84,VendorB - Flux Materials,Road,Thuvakudi WH-2,18,1/5/2025,1/25/2025,20,Delayed,Quality Rejection by BHEL,25460,No,3
+MNT-2024-1111,12/26/2024,E9015-B9,Creep Resistant,BHEL Trichy,366,182.65,66849.9,VendorB - Flux Materials,Road,Thuvakudi WH-2,29,1/24/2025,2/1/2025,8,Delayed,Equipment Breakdown,8272,Yes,2.9
+MNT-2024-1112,2/22/2024,E308-16,Stainless Steel,BHEL Trichy,1397,98.72,137911.84,VendorC - Wire Rod Co,Rail,Thuvakudi WH-2,15,3/8/2024,3/19/2024,11,Delayed,Equipment Breakdown,9394,Yes,3.8
+MNT-2024-1113,4/10/2024,Abrasion-AR,Hard Facing,BHEL Trichy,1356,208.04,282102.24,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,13,4/23/2024,5/4/2024,11,Delayed,Raw Material Shortage,8921,Yes,3.5
+MNT-2024-1114,4/23/2024,E309,Stainless Steel,BHEL Trichy,1345,124.99,168111.55,VendorD - Coating Chemicals,Road,BHEL Gate Store,26,5/19/2024,5/24/2024,5,Delayed,Payment Delay,2360,Yes,2.1
+MNT-2024-1115,10/20/2024,E9015-B9,Creep Resistant,BHEL Trichy,1584,172.37,273034.08,VendorB - Flux Materials,Road,BHEL Gate Store,28,11/17/2024,11/25/2024,8,Delayed,Payment Delay,5928,Yes,3.2
+MNT-2024-1116,3/4/2024,Abrasion-AR,Hard Facing,BHEL Ranipet,935,127.26,118988.1,VendorB - Flux Materials,Rail,BHEL Gate Store,24,3/28/2024,4/10/2024,13,Delayed,Quality Rejection by BHEL,15977,No,2.1
+MNT-2024-1117,9/4/2024,E316L,Stainless Steel,BHEL Ranipet,90,168.91,15201.9,VendorB - Flux Materials,Road,Thuvakudi WH-2,24,9/28/2024,10/11/2024,13,Delayed,Raw Material Shortage,14690,Yes,3.1
+MNT-2024-1118,9/7/2024,Impact-AR,Hard Facing,BHEL Trichy,128,118.92,15221.76,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,13,9/20/2024,9/28/2024,8,Delayed,Payment Delay,3856,Yes,3.1
+MNT-2024-1119,4/14/2024,E7016,Low Hydrogen,BHEL Ranipet,1098,87.17,95712.66,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,25,5/9/2024,5/17/2024,8,Delayed,Transport Delay,4536,Yes,2.3
+MNT-2024-1120,9/20/2024,E9015-B9,Creep Resistant,Babcock Borsig,1543,217.9,336219.7,VendorB - Flux Materials,Rail,Thuvakudi WH-2,13,10/3/2024,10/11/2024,8,Delayed,Transport Delay,5008,Yes,1.6
+MNT-2024-1121,8/2/2024,E7018,Low Hydrogen,BHEL Trichy,1337,179.26,239670.62,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,23,8/25/2024,9/6/2024,12,Delayed,Raw Material Shortage,14328,Yes,2.1
+MNT-2024-1122,8/24/2024,E7016,Low Hydrogen,BHEL Trichy,386,102.46,39549.56,VendorD - Coating Chemicals,Rail,Thuvakudi WH-2,16,9/9/2024,9/26/2024,17,Delayed,Equipment Breakdown,13090,Yes,3.4
+MNT-2024-1123,12/7/2024,E8018-B2,Creep Resistant,BHEL Trichy,1751,195.53,342373.03,VendorB - Flux Materials,Rail,Thuvakudi WH-2,30,1/6/2025,1/17/2025,11,Delayed,Payment Delay,7029,Yes,3.8
+MNT-2024-1124,4/27/2024,Abrasion-AR,Hard Facing,BHEL Ranipet,1492,135.78,202583.76,VendorB - Flux Materials,Road,Thuvakudi WH-2,18,5/15/2024,5/26/2024,11,Delayed,Raw Material Shortage,11396,Yes,3.1
+MNT-2024-1125,12/1/2024,E309,Stainless Steel,BHEL Trichy,706,149.74,105716.44,VendorC - Wire Rod Co,Road,Thuvakudi WH-1,19,12/20/2024,12/29/2024,9,Delayed,Transport Delay,5571,Yes,3
+MNT-2024-1126,1/30/2024,E8018-B2,Creep Resistant,Mitsui Babcock,1745,161.22,281328.9,VendorB - Flux Materials,Road,Thuvakudi WH-2,12,2/11/2024,2/23/2024,12,Delayed,Raw Material Shortage,8916,Yes,2.7
+MNT-2024-1127,2/6/2024,E308-16,Stainless Steel,BHEL Ranipet,650,118.75,77187.5,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,30,3/7/2024,3/13/2024,6,Delayed,Equipment Breakdown,7752,Yes,1.8
+MNT-2024-1128,4/16/2024,E7016,Low Hydrogen,BHEL Trichy,1671,157.16,262614.36,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,22,5/8/2024,5/12/2024,4,Delayed,Transport Delay,2568,Yes,3.6
+MNT-2024-1129,12/20/2024,ENiFe-CI,Cast Iron,Mitsui Babcock,1137,95.61,108708.57,VendorC - Wire Rod Co,Rail,Thuvakudi WH-2,16,1/5/2025,1/23/2025,18,Delayed,Equipment Breakdown,20682,Yes,3
+MNT-2024-1130,3/12/2024,E6010,Mild Steel,BHEL Ranipet,1059,160.22,169672.98,VendorC - Wire Rod Co,Road,Thuvakudi WH-1,25,4/6/2024,5/1/2024,25,Delayed,Quality Rejection by BHEL,31950,No,3.6
+MNT-2024-1131,11/2/2024,E9015-B9,Creep Resistant,BHEL Ranipet,378,198.5,75033,VendorD - Coating Chemicals,Rail,BHEL Gate Store,10,11/12/2024,11/12/2024,0,On-Time,None,0,Yes,3.9
+MNT-2024-1132,8/6/2024,ENi-CI,Cast Iron,BHEL Ranipet,1434,95.18,136488.12,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,23,8/29/2024,8/29/2024,0,On-Time,None,0,Yes,4.3
+MNT-2024-1133,6/18/2024,E8018-B2,Creep Resistant,BHEL Ranipet,1095,150.36,164644.2,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,13,7/1/2024,7/6/2024,5,Delayed,Transport Delay,1585,Yes,2
+MNT-2024-1134,7/6/2024,E316L,Stainless Steel,BHEL Ranipet,1021,190.1,194092.1,VendorC - Wire Rod Co,Road,BHEL Gate Store,20,7/26/2024,7/26/2024,0,On-Time,None,0,Yes,4.1
+MNT-2024-1135,10/10/2024,E7016,Low Hydrogen,BHEL Trichy,1743,124.04,216201.72,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,11,10/21/2024,10/31/2024,10,Delayed,Payment Delay,8230,Yes,2.6
+MNT-2024-1136,12/1/2024,E308-16,Stainless Steel,BHEL Ranipet,1671,100.92,168637.32,VendorC - Wire Rod Co,Road,Thuvakudi WH-1,25,12/26/2024,1/11/2025,16,Delayed,Quality Rejection by BHEL,17984,No,3.1
+MNT-2024-1137,10/10/2024,E7014,Mild Steel,BHEL Ranipet,1166,162.5,189475,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,22,11/1/2024,11/10/2024,9,Delayed,Transport Delay,4077,Yes,1.7
+MNT-2024-1138,10/5/2024,E6013,Mild Steel,BHEL Trichy,820,168.25,137965,VendorD - Coating Chemicals,Road,BHEL Gate Store,29,11/3/2024,11/18/2024,15,Delayed,Equipment Breakdown,20835,Yes,3.1
+MNT-2024-1139,12/7/2024,ENi-CI,Cast Iron,Mitsui Babcock,987,169.41,167207.67,VendorA - Iron Ore Supplies,Rail,Thuvakudi WH-1,30,1/6/2025,1/21/2025,15,Delayed,Quality Rejection by BHEL,13545,No,3
+MNT-2024-1140,3/12/2024,Impact-AR,Hard Facing,BHEL Trichy,1201,180.87,217224.87,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,19,3/31/2024,4/20/2024,20,Delayed,Raw Material Shortage,18180,Yes,1.9
+MNT-2024-1141,10/17/2024,E6013,Mild Steel,BHEL Trichy,130,196.34,25524.2,VendorD - Coating Chemicals,Road,Thuvakudi WH-2,26,11/12/2024,11/12/2024,0,On-Time,None,0,Yes,4.5
+MNT-2024-1142,1/8/2024,E316L,Stainless Steel,BHEL Ranipet,1266,164.92,208788.72,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,22,1/30/2024,1/30/2024,0,On-Time,None,0,Yes,4.9
+MNT-2024-1143,11/25/2024,E7014,Mild Steel,BHEL Ranipet,484,205.93,99670.12,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,25,12/20/2024,1/6/2025,17,Delayed,Raw Material Shortage,10455,Yes,2.5
+MNT-2024-1144,3/3/2024,E6013,Mild Steel,BHEL Ranipet,1017,87.4,88885.8,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,14,3/17/2024,3/29/2024,12,Delayed,High Demand Surge,3888,Yes,2.5
+MNT-2024-1145,12/21/2024,E9015-B9,Creep Resistant,BHEL Trichy,1544,187.51,289515.44,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,14,1/4/2025,1/4/2025,0,On-Time,None,0,Yes,3.6
+MNT-2024-1146,1/17/2024,ENiFe-CI,Cast Iron,BHEL Ranipet,174,86.99,15136.26,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,10,1/27/2024,2/3/2024,7,Delayed,Improper Storage,3262,Yes,1.7
+MNT-2024-1147,1/31/2024,E7018,Low Hydrogen,BHEL Trichy,802,213.08,170890.16,VendorB - Flux Materials,Road,BHEL Gate Store,20,2/20/2024,3/7/2024,16,Delayed,Equipment Breakdown,18384,Yes,2.6
+MNT-2024-1148,3/24/2024,E7014,Mild Steel,BHEL Trichy,1692,141.43,239299.56,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,30,4/23/2024,5/4/2024,11,Delayed,Payment Delay,8778,Yes,3.3
+MNT-2024-1149,2/1/2024,E7018,Low Hydrogen,Mitsui Babcock,1383,179.94,248857.02,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,29,3/1/2024,3/1/2024,0,On-Time,None,0,Yes,4.7
+MNT-2024-1150,6/7/2024,E308-16,Stainless Steel,Mitsui Babcock,927,216.81,200982.87,VendorA - Iron Ore Supplies,Rail,BHEL Gate Store,28,7/5/2024,7/11/2024,6,Delayed,High Demand Surge,2352,Yes,2.4
+MNT-2024-1151,12/18/2024,E316L,Stainless Steel,BHEL Ranipet,708,120.51,85321.08,VendorB - Flux Materials,Road,Thuvakudi WH-2,10,12/28/2024,1/2/2025,5,Delayed,Improper Storage,1150,Yes,2.8
+MNT-2024-1152,10/19/2024,Impact-AR,Hard Facing,Mitsui Babcock,610,216.67,132168.7,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,14,11/2/2024,11/21/2024,19,Delayed,Raw Material Shortage,22040,Yes,3.1
+MNT-2024-1153,4/12/2024,E309,Stainless Steel,BHEL Trichy,683,166.93,114013.19,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,17,4/29/2024,5/8/2024,9,Delayed,Transport Delay,4842,Yes,3.1
+MNT-2024-1154,10/3/2024,E7018,Low Hydrogen,BHEL Ranipet,1148,193.89,222585.72,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,12,10/15/2024,10/15/2024,0,On-Time,None,0,Yes,4.5
+MNT-2024-1155,9/16/2024,E7016,Low Hydrogen,BHEL Trichy,463,110.54,51180.02,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,28,10/14/2024,10/17/2024,3,Delayed,Improper Storage,591,Yes,1.9
+MNT-2024-1156,3/17/2024,E9015-B9,Creep Resistant,BHEL Trichy,141,209.55,29546.55,VendorC - Wire Rod Co,Road,BHEL Gate Store,17,4/3/2024,4/3/2024,0,On-Time,None,0,Yes,4
+MNT-2024-1157,6/10/2024,Impact-AR,Hard Facing,BHEL Trichy,112,131.56,14734.72,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,29,7/9/2024,7/24/2024,15,Delayed,Raw Material Shortage,9315,Yes,1.7
+MNT-2024-1158,5/23/2024,E7016,Low Hydrogen,Babcock Borsig,248,212.78,52769.44,VendorD - Coating Chemicals,Rail,Thuvakudi WH-2,23,6/15/2024,6/21/2024,6,Delayed,Seasonal Disruption,1002,Yes,2.1
+MNT-2024-1159,1/15/2024,E6013,Mild Steel,BHEL Trichy,121,160.25,19390.25,VendorB - Flux Materials,Road,Thuvakudi WH-1,11,1/26/2024,1/26/2024,0,On-Time,None,0,Yes,4.7
+MNT-2024-1160,12/27/2024,E309,Stainless Steel,BHEL Ranipet,576,128.03,73745.28,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,12,1/8/2025,1/18/2025,10,Delayed,Raw Material Shortage,6910,Yes,3.7
+MNT-2024-1161,7/8/2024,E8018-B2,Creep Resistant,BHEL Ranipet,1526,114.93,175383.18,VendorB - Flux Materials,Road,Thuvakudi WH-1,17,7/25/2024,8/5/2024,11,Delayed,Quality Rejection by BHEL,11682,No,3.7
+MNT-2024-1162,9/19/2024,E6013,Mild Steel,Babcock Borsig,1609,218.03,350810.27,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,30,10/19/2024,10/26/2024,7,Delayed,Raw Material Shortage,4921,Yes,1.8
+MNT-2024-1163,10/29/2024,Abrasion-AR,Hard Facing,BHEL Trichy,1602,173.09,277290.18,VendorB - Flux Materials,Road,BHEL Gate Store,24,11/22/2024,12/2/2024,10,Delayed,High Demand Surge,3650,Yes,2.4
+MNT-2024-1164,8/13/2024,E316L,Stainless Steel,BHEL Trichy,1703,104.33,177673.99,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,17,8/30/2024,9/16/2024,17,Delayed,Raw Material Shortage,10404,Yes,2.6
+MNT-2024-1165,11/12/2024,E7016,Low Hydrogen,Mitsui Babcock,1870,186.13,348063.1,VendorB - Flux Materials,Rail,Thuvakudi WH-1,21,12/3/2024,12/20/2024,17,Delayed,Equipment Breakdown,19669,Yes,3.7
+MNT-2024-1166,6/14/2024,E316L,Stainless Steel,Mitsui Babcock,1027,100.61,103326.47,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,17,7/1/2024,7/11/2024,10,Delayed,Equipment Breakdown,8460,Yes,2.3
+MNT-2024-1167,3/17/2024,E9015-B9,Creep Resistant,BHEL Trichy,906,140.59,127374.54,VendorD - Coating Chemicals,Rail,Thuvakudi WH-2,18,4/4/2024,4/9/2024,5,Delayed,Transport Delay,1565,Yes,2.1
+MNT-2024-1168,2/25/2024,Impact-AR,Hard Facing,BHEL Trichy,984,206.93,203619.12,VendorB - Flux Materials,Road,Thuvakudi WH-2,20,3/16/2024,3/16/2024,0,On-Time,None,0,Yes,3.2
+MNT-2024-1169,3/2/2024,ENiFe-CI,Cast Iron,BHEL Trichy,1595,112.22,178990.9,VendorB - Flux Materials,Road,Thuvakudi WH-2,18,3/20/2024,3/28/2024,8,Delayed,Transport Delay,4168,Yes,3.8
+MNT-2024-1170,7/31/2024,E7016,Low Hydrogen,Babcock Borsig,167,197.36,32959.12,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,15,8/15/2024,8/24/2024,9,Delayed,Equipment Breakdown,7623,Yes,3.8
+MNT-2024-1171,1/1/2024,E6013,Mild Steel,BHEL Trichy,636,110.09,70017.24,VendorC - Wire Rod Co,Rail,Thuvakudi WH-2,26,1/27/2024,2/5/2024,9,Delayed,Transport Delay,2880,Yes,3.6
+MNT-2024-1172,9/24/2024,E7016,Low Hydrogen,BHEL Trichy,1507,108.71,163825.97,VendorB - Flux Materials,Rail,Thuvakudi WH-1,17,10/11/2024,10/15/2024,4,Delayed,Transport Delay,1376,Yes,3.5
+MNT-2024-1173,3/11/2024,E9015-B9,Creep Resistant,BHEL Ranipet,1421,180.55,256561.55,VendorC - Wire Rod Co,Rail,Thuvakudi WH-1,29,4/9/2024,4/28/2024,19,Delayed,Raw Material Shortage,15124,Yes,2.8
+MNT-2024-1174,6/26/2024,E7016,Low Hydrogen,BHEL Trichy,627,198.66,124559.82,VendorD - Coating Chemicals,Road,BHEL Gate Store,20,7/16/2024,7/26/2024,10,Delayed,High Demand Surge,2460,Yes,1.5
+MNT-2024-1175,10/15/2024,Abrasion-AR,Hard Facing,BHEL Ranipet,125,107.07,13383.75,VendorC - Wire Rod Co,Rail,Thuvakudi WH-1,21,11/5/2024,11/26/2024,21,Delayed,Quality Rejection by BHEL,29148,No,2.9
+MNT-2024-1176,7/1/2024,E6013,Mild Steel,BHEL Trichy,1722,197.06,339337.32,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,17,7/18/2024,7/22/2024,4,Delayed,Improper Storage,1380,Yes,2.8
+MNT-2024-1177,9/19/2024,E6013,Mild Steel,BHEL Trichy,1136,193.61,219940.96,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,10,9/29/2024,10/6/2024,7,Delayed,Equipment Breakdown,5047,Yes,2.1
+MNT-2024-1178,6/8/2024,E6010,Mild Steel,BHEL Trichy,1187,195.32,231844.84,VendorB - Flux Materials,Rail,Thuvakudi WH-1,18,6/26/2024,7/3/2024,7,Delayed,Raw Material Shortage,4333,Yes,1.7
+MNT-2024-1179,11/22/2024,E9015-B9,Creep Resistant,BHEL Ranipet,1000,155.59,155590,VendorC - Wire Rod Co,Road,BHEL Gate Store,28,12/20/2024,1/13/2025,24,Delayed,Quality Rejection by BHEL,21720,No,2.3
+MNT-2024-1180,8/26/2024,E6010,Mild Steel,BHEL Ranipet,1249,152.6,190597.4,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,25,9/20/2024,10/1/2024,11,Delayed,Raw Material Shortage,7832,Yes,1.8
+MNT-2024-1181,12/8/2024,E316L,Stainless Steel,Mitsui Babcock,996,185.79,185046.84,VendorB - Flux Materials,Rail,Thuvakudi WH-1,28,1/5/2025,1/12/2025,7,Delayed,Payment Delay,6195,Yes,3.4
+MNT-2024-1182,1/27/2024,E8018-B2,Creep Resistant,BHEL Trichy,743,139.1,103351.3,VendorD - Coating Chemicals,Road,Thuvakudi WH-2,21,2/17/2024,3/6/2024,18,Delayed,Equipment Breakdown,18774,Yes,3.1
+MNT-2024-1183,1/28/2024,Impact-AR,Hard Facing,Babcock Borsig,1109,104.79,116212.11,VendorC - Wire Rod Co,Road,BHEL Gate Store,20,2/17/2024,3/3/2024,15,Delayed,Payment Delay,13170,Yes,2.3
+MNT-2024-1184,9/28/2024,Impact-AR,Hard Facing,BHEL Trichy,191,128.79,24598.89,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,15,10/13/2024,10/29/2024,16,Delayed,Quality Rejection by BHEL,21056,No,3
+MNT-2024-1185,1/24/2024,E7016,Low Hydrogen,BHEL Trichy,120,201.86,24223.2,VendorD - Coating Chemicals,Road,BHEL Gate Store,11,2/4/2024,2/4/2024,0,On-Time,None,0,Yes,4.2
+MNT-2024-1186,3/3/2024,E8018-B2,Creep Resistant,BHEL Ranipet,77,143.55,11053.35,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,26,3/29/2024,4/3/2024,5,Delayed,Payment Delay,2735,Yes,1.8
+MNT-2024-1187,9/20/2024,E308-16,Stainless Steel,BHEL Ranipet,223,147.97,32997.31,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,18,10/8/2024,10/22/2024,14,Delayed,Quality Rejection by BHEL,17500,No,1.8
+MNT-2024-1188,5/4/2024,E7014,Mild Steel,Mitsui Babcock,1566,158.75,248602.5,VendorD - Coating Chemicals,Road,Thuvakudi WH-2,12,5/16/2024,5/26/2024,10,Delayed,High Demand Surge,5120,Yes,3.1
+MNT-2024-1189,10/7/2024,E7016,Low Hydrogen,BHEL Ranipet,1305,149.51,195110.55,VendorB - Flux Materials,Road,Thuvakudi WH-2,19,10/26/2024,11/15/2024,20,Delayed,Raw Material Shortage,18340,Yes,1.6
+MNT-2024-1190,6/29/2024,E308-16,Stainless Steel,BHEL Trichy,1815,213.53,387556.95,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,15,7/14/2024,8/3/2024,20,Delayed,Quality Rejection by BHEL,27400,No,2.2
+MNT-2024-1191,1/12/2024,E7018,Low Hydrogen,BHEL Trichy,1178,94.02,110755.56,VendorB - Flux Materials,Road,Thuvakudi WH-1,15,1/27/2024,1/27/2024,0,On-Time,None,0,Yes,4.7
+MNT-2024-1192,2/25/2024,E309,Stainless Steel,BHEL Ranipet,511,218.56,111684.16,VendorD - Coating Chemicals,Road,Thuvakudi WH-2,26,3/22/2024,4/6/2024,15,Delayed,Payment Delay,11670,Yes,3.6
+MNT-2024-1193,4/13/2024,E316L,Stainless Steel,BHEL Trichy,1300,199.75,259675,VendorC - Wire Rod Co,Rail,BHEL Gate Store,29,5/12/2024,5/25/2024,13,Delayed,Quality Rejection by BHEL,16718,No,2.1
+MNT-2024-1194,1/3/2024,E8018-B2,Creep Resistant,BHEL Ranipet,1618,159.24,257650.32,VendorB - Flux Materials,Road,Thuvakudi WH-1,23,1/26/2024,2/3/2024,8,Delayed,Raw Material Shortage,8872,Yes,2.4
+MNT-2024-1195,8/19/2024,ENi-CI,Cast Iron,BHEL Trichy,639,182.61,116687.79,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,24,9/12/2024,9/16/2024,4,Delayed,Seasonal Disruption,1120,Yes,2.4
+MNT-2024-1196,9/12/2024,ENiFe-CI,Cast Iron,BHEL Ranipet,959,125.5,120354.5,VendorC - Wire Rod Co,Road,BHEL Gate Store,22,10/4/2024,10/4/2024,0,On-Time,None,0,Yes,4.1
+MNT-2024-1197,6/18/2024,Abrasion-AR,Hard Facing,BHEL Trichy,1777,167.09,296918.93,VendorD - Coating Chemicals,Rail,Thuvakudi WH-1,20,7/8/2024,7/11/2024,3,Delayed,Seasonal Disruption,798,Yes,2
+MNT-2024-1198,5/11/2024,E316L,Stainless Steel,Mitsui Babcock,1884,152.14,286631.76,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,28,6/8/2024,6/19/2024,11,Delayed,High Demand Surge,6556,Yes,2.2
+MNT-2024-1199,7/2/2024,ENi-CI,Cast Iron,Babcock Borsig,1267,176.29,223359.43,VendorD - Coating Chemicals,Road,Thuvakudi WH-2,11,7/13/2024,7/25/2024,12,Delayed,Payment Delay,10620,Yes,1.5
+MNT-2024-1200,9/13/2024,E6010,Mild Steel,BHEL Ranipet,1378,160.78,221554.84,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,22,10/5/2024,10/17/2024,12,Delayed,High Demand Surge,3336,Yes,3.5
+MNT-2024-1201,9/28/2024,E316L,Stainless Steel,BHEL Ranipet,399,133.97,53454.03,VendorD - Coating Chemicals,Road,BHEL Gate Store,12,10/10/2024,10/10/2024,0,On-Time,None,0,Yes,3.7
+MNT-2024-1202,5/30/2024,E6010,Mild Steel,Mitsui Babcock,1730,211.28,365514.4,VendorB - Flux Materials,Road,BHEL Gate Store,20,6/19/2024,6/25/2024,6,Delayed,Improper Storage,2190,Yes,3
+MNT-2024-1203,4/3/2024,ENiFe-CI,Cast Iron,BHEL Trichy,1340,161.27,216101.8,VendorB - Flux Materials,Rail,Thuvakudi WH-2,11,4/14/2024,4/18/2024,4,Delayed,High Demand Surge,1520,Yes,2.8
+MNT-2024-1204,1/2/2024,E8018-B2,Creep Resistant,BHEL Ranipet,1505,178.24,268251.2,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,19,1/21/2024,1/24/2024,3,Delayed,High Demand Surge,1065,Yes,2.4
+MNT-2024-1205,9/11/2024,E6010,Mild Steel,BHEL Ranipet,1211,120.91,146422.01,VendorA - Iron Ore Supplies,Rail,Thuvakudi WH-1,27,10/8/2024,10/25/2024,17,Delayed,Raw Material Shortage,19448,Yes,2.7
+MNT-2024-1206,3/21/2024,E7014,Mild Steel,BHEL Ranipet,1605,153.78,246816.9,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,26,4/16/2024,4/26/2024,10,Delayed,Quality Rejection by BHEL,9020,No,1.7
+MNT-2024-1207,11/28/2024,ENiFe-CI,Cast Iron,BHEL Ranipet,1451,189.03,274282.53,VendorD - Coating Chemicals,Road,Thuvakudi WH-1,10,12/8/2024,12/18/2024,10,Delayed,Payment Delay,4730,Yes,3.1
+MNT-2024-1208,2/20/2024,E308-16,Stainless Steel,BHEL Trichy,179,132.1,23645.9,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,28,3/19/2024,4/12/2024,24,Delayed,Quality Rejection by BHEL,34512,No,2.4
+MNT-2024-1209,1/28/2024,E6013,Mild Steel,BHEL Trichy,538,118.66,63839.08,VendorD - Coating Chemicals,Road,Thuvakudi WH-2,29,2/26/2024,2/29/2024,3,Delayed,Transport Delay,1143,Yes,3.6
+MNT-2024-1210,8/2/2024,Impact-AR,Hard Facing,BHEL Trichy,566,214.6,121463.6,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,29,8/31/2024,9/12/2024,12,Delayed,Payment Delay,10632,Yes,1.7
+MNT-2024-1211,7/23/2024,E8018-B2,Creep Resistant,BHEL Trichy,95,192.02,18241.9,VendorB - Flux Materials,Road,Thuvakudi WH-2,25,8/17/2024,8/17/2024,0,On-Time,None,0,Yes,3.5
+MNT-2024-1212,5/28/2024,E7014,Mild Steel,BHEL Trichy,1200,134,160800,VendorD - Coating Chemicals,Rail,Thuvakudi WH-1,22,6/19/2024,7/9/2024,20,Delayed,Quality Rejection by BHEL,26920,No,3.5
+MNT-2024-1213,6/28/2024,E308-16,Stainless Steel,BHEL Trichy,551,137.29,75646.79,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-2,27,7/25/2024,7/25/2024,0,On-Time,None,0,Yes,3.9
+MNT-2024-1214,1/13/2024,E308-16,Stainless Steel,BHEL Trichy,1698,106.05,180072.9,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,20,2/2/2024,2/20/2024,18,Delayed,Raw Material Shortage,13176,Yes,1.7
+MNT-2024-1215,5/2/2024,E7018,Low Hydrogen,BHEL Ranipet,803,132.64,106509.92,VendorB - Flux Materials,Road,Thuvakudi WH-2,15,5/17/2024,6/8/2024,22,Delayed,Quality Rejection by BHEL,26070,No,2.9
+MNT-2024-1216,8/19/2024,ENi-CI,Cast Iron,BHEL Trichy,1979,180.37,356952.23,VendorD - Coating Chemicals,Rail,Thuvakudi WH-1,14,9/2/2024,9/2/2024,0,On-Time,None,0,Yes,3.5
+MNT-2024-1217,11/7/2024,E309,Stainless Steel,BHEL Ranipet,485,101.94,49440.9,VendorC - Wire Rod Co,Rail,Thuvakudi WH-2,26,12/3/2024,12/3/2024,0,On-Time,None,0,Yes,4.5
+MNT-2024-1218,12/2/2024,E8018-B2,Creep Resistant,BHEL Ranipet,347,126.96,44055.12,VendorC - Wire Rod Co,Road,Thuvakudi WH-1,28,12/30/2024,12/30/2024,0,On-Time,None,0,Yes,3.8
+MNT-2024-1219,12/5/2024,E6010,Mild Steel,BHEL Ranipet,189,160.87,30404.43,VendorB - Flux Materials,Road,Thuvakudi WH-1,13,12/18/2024,12/18/2024,0,On-Time,None,0,Yes,3.7
+MNT-2024-1220,6/8/2024,ENiFe-CI,Cast Iron,Mitsui Babcock,513,123.96,63591.48,VendorB - Flux Materials,Road,BHEL Gate Store,12,6/20/2024,6/29/2024,9,Delayed,Transport Delay,3996,Yes,2.3
+MNT-2024-1221,1/16/2024,Impact-AR,Hard Facing,Babcock Borsig,1441,192.92,277997.72,VendorB - Flux Materials,Road,Thuvakudi WH-1,21,2/6/2024,2/14/2024,8,Delayed,Transport Delay,4088,Yes,1.6
+MNT-2024-1222,11/17/2024,E9015-B9,Creep Resistant,BHEL Ranipet,422,124.35,52475.7,VendorB - Flux Materials,Road,Thuvakudi WH-2,13,11/30/2024,12/18/2024,18,Delayed,Quality Rejection by BHEL,25614,No,3.2
+MNT-2024-1223,3/23/2024,E9015-B9,Creep Resistant,BHEL Ranipet,455,187.19,85171.45,VendorD - Coating Chemicals,Road,BHEL Gate Store,23,4/15/2024,4/29/2024,14,Delayed,Quality Rejection by BHEL,16646,No,3.2
+MNT-2024-1224,9/11/2024,ENiFe-CI,Cast Iron,BHEL Trichy,571,209.97,119892.87,VendorB - Flux Materials,Rail,BHEL Gate Store,26,10/7/2024,10/24/2024,17,Delayed,Raw Material Shortage,20213,Yes,2.3
+MNT-2024-1225,11/6/2024,E6013,Mild Steel,BHEL Trichy,550,176.94,97317,VendorC - Wire Rod Co,Road,BHEL Gate Store,11,11/17/2024,11/20/2024,3,Delayed,Transport Delay,1389,Yes,2
+MNT-2024-1226,7/20/2024,E308-16,Stainless Steel,BHEL Ranipet,1747,114.81,200573.07,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,29,8/18/2024,8/18/2024,0,On-Time,None,0,Yes,4.1
+MNT-2024-1227,12/20/2024,E308-16,Stainless Steel,Babcock Borsig,1562,177.94,277942.28,VendorD - Coating Chemicals,Road,Thuvakudi WH-2,26,1/15/2025,1/15/2025,0,On-Time,None,0,Yes,4.7
+MNT-2024-1228,12/10/2024,E8018-B2,Creep Resistant,BHEL Ranipet,1783,210.3,374964.9,VendorA - Iron Ore Supplies,Rail,Thuvakudi WH-2,26,1/5/2025,1/19/2025,14,Delayed,Quality Rejection by BHEL,18214,No,3.3
+MNT-2024-1229,3/24/2024,E6013,Mild Steel,Babcock Borsig,533,158.43,84443.19,VendorC - Wire Rod Co,Rail,BHEL Gate Store,30,4/23/2024,5/1/2024,8,Delayed,Payment Delay,7144,Yes,1.6
+MNT-2024-1230,6/8/2024,E308-16,Stainless Steel,BHEL Trichy,329,177.64,58443.56,VendorA - Iron Ore Supplies,Rail,BHEL Gate Store,14,6/22/2024,7/4/2024,12,Delayed,Equipment Breakdown,16632,Yes,2.6
+MNT-2024-1231,6/28/2024,E9015-B9,Creep Resistant,BHEL Trichy,323,204.43,66030.89,VendorD - Coating Chemicals,Rail,BHEL Gate Store,19,7/17/2024,7/31/2024,14,Delayed,Quality Rejection by BHEL,19614,No,2.8
+MNT-2024-1232,12/12/2024,E308-16,Stainless Steel,BHEL Ranipet,1276,217.21,277159.96,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,14,12/26/2024,1/6/2025,11,Delayed,Payment Delay,9075,Yes,2
+MNT-2024-1233,1/23/2024,E9015-B9,Creep Resistant,BHEL Trichy,1884,122.92,231581.28,VendorC - Wire Rod Co,Road,Thuvakudi WH-1,11,2/3/2024,2/19/2024,16,Delayed,Quality Rejection by BHEL,14608,No,3.1
+MNT-2024-1234,8/27/2024,E309,Stainless Steel,Babcock Borsig,793,124.08,98395.44,VendorB - Flux Materials,Road,Thuvakudi WH-2,28,9/24/2024,10/6/2024,12,Delayed,Quality Rejection by BHEL,10152,No,1.5
+MNT-2024-1235,11/26/2024,Abrasion-AR,Hard Facing,BHEL Ranipet,939,150.93,141723.27,VendorC - Wire Rod Co,Road,Thuvakudi WH-1,25,12/21/2024,12/21/2024,0,On-Time,None,0,Yes,4.6
+MNT-2024-1236,11/10/2024,E308-16,Stainless Steel,BHEL Trichy,1482,118.94,176269.08,VendorA - Iron Ore Supplies,Road,BHEL Gate Store,30,12/10/2024,12/10/2024,0,On-Time,None,0,Yes,3.5
+MNT-2024-1237,5/31/2024,E7014,Mild Steel,BHEL Ranipet,430,214.87,92394.1,VendorA - Iron Ore Supplies,Road,Thuvakudi WH-1,21,6/21/2024,7/2/2024,11,Delayed,High Demand Surge,6039,Yes,1.9
+MNT-2024-1238,4/4/2024,Abrasion-AR,Hard Facing,BHEL Ranipet,1740,133.09,231576.6,VendorC - Wire Rod Co,Road,Thuvakudi WH-2,30,5/4/2024,5/12/2024,8,Delayed,Equipment Breakdown,8616,Yes,1.8
+MNT-2024-1239,1/22/2024,E308-16,Stainless Steel,Mitsui Babcock,1210,193.38,233989.8,VendorC - Wire Rod Co,Rail,Thuvakudi WH-1,13,2/4/2024,2/26/2024,22,Delayed,Quality Rejection by BHEL,18722,No,3.7
+MNT-2024-1240,10/24/2024,E309,Stainless Steel,BHEL Trichy,214,104.15,22288.1,VendorB - Flux Materials,Road,BHEL Gate Store,30,11/23/2024,12/1/2024,8,Delayed,Equipment Breakdown,6936,Yes,1.8
